@@ -1,12 +1,9 @@
 # Does Family Engagement Help Low-Income Students More?
 ### Compensatory effects on K-12 grades, modeled with generalized linear models
 
-[![R](https://img.shields.io/badge/R-4.0%2B-blue)](https://www.r-project.org/)
-[![tidymodels](https://img.shields.io/badge/tidymodels-1.0%2B-orange)](https://www.tidymodels.org/)
-
 ## Live Project Page
 > **[View Interactive Project Page](https://cece15.github.io/educational-equity-family-engagement)**
-> A narrative walkthrough accessible to all audiences — including visualizations and policy implications
+> A walkthrough for any reader, with the visualizations and policy implications
 
 > **Research Question:** Does family engagement in education serve a compensatory function, helping disadvantaged students more than their advantaged peers?
 
@@ -19,7 +16,7 @@ This project analyzes national survey data (N=25,391) to investigate whether par
 - **Achievement Gap:** High-income students are 1.7x more likely to earn A's (62.3% vs. 36.5%)
 - **Compensatory Effect:** School engagement reduces at-risk probability MORE for low-income students (β = -0.20, OR = 0.82, p = 0.009)
 - **Strongest Predictor:** Homework involvement (41% reduction in at-risk odds per SD increase)
-- **Robust Results:** Findings replicated across 4 different statistical models
+- **Consistent results:** the findings held across 4 different statistical models
 
 ## Learning Objectives Demonstrated
 
@@ -182,7 +179,7 @@ lda_spec <- discrim_linear() %>%
 
 **Convergence Check:**
 - LDA Accuracy: 62.6% vs. Multinomial: 62.9%
-- Nearly identical results → findings robust to model assumptions
+- Nearly identical results, so the findings do not depend on one model's assumptions
 
 ## Key Visualizations
 
@@ -226,7 +223,7 @@ still has the class imbalance problem described below: it predicts almost no at-
 ## Key Statistical Insights
 
 ### 1. Interaction Effects Matter
-Main effects show "engagement helps." **Interactions** show "engagement helps low-income students MORE"—that's the policy-relevant finding.
+Main effects show "engagement helps." **Interactions** show "engagement helps low-income students MORE". That is the finding that matters for policy.
 
 ### 2. Class Imbalance Hides Failure
 The binary logistic model's high accuracy masked near-total failure on the minority class (1.3% specificity). Always check:
@@ -239,7 +236,7 @@ When multinomial logistic and LDA (different assumptions) yield nearly identical
 
 ### 4. Effect Sizes > P-values
 Homework involvement: OR = 0.59, p < 0.001
-- Statistical significance: ✓
+- Statistical significance: yes
 - Practical significance: a 41% reduction in at-risk odds per standard deviation is large
 
 ## Reflections on Learning Objectives
@@ -264,7 +261,7 @@ Each model makes specific distributional assumptions about the response.
 
 1. **Prioritize homework involvement programs** (strongest effect: OR = 0.59)
 2. **Target low-income families** (compensatory effect: 18% greater benefit)
-3. **Focus on accessible activities** (PTA meetings, events—no special resources needed)
+3. **Focus on accessible activities** (PTA meetings and events, which need no special resources)
 4. **Support students with disabilities** (highest risk factor: OR = 1.61)
 
 ## Future Directions
@@ -292,6 +289,6 @@ Each model makes specific distributional assumptions about the response.
 ---
 
 ## Acknowledgments
-- Co-authored with **Likhitha Chowdary** — GVSU MS Data Science & Analytics
+- Co-authored with **Likhitha Chowdary**, GVSU MS Data Science & Analytics
 - NCES for making PFI survey data publicly available
 - tidymodels team for excellent modeling framework
